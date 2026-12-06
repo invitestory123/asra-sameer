@@ -40,7 +40,7 @@ var $={
   venue:{
     name:_wv.name??'Indira Colony, Banswara',
     address:_wv.address??'Indira Colony, Banswara, Bhawanpura, Rajasthan',
-    locationShort:_wv.locationShort??'Banswara, Rajasthan',
+    locationShort:_wv.locationShort??'Dungarpur, Rajasthan',
     mapUrl:_wv.mapsUrl??_wv.mapUrl??'https://maps.app.goo.gl/ZePtbzXpX1Z15ZJZA?g_st=ic'
   },
   events:_we.length?_we:[

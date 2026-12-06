@@ -34,7 +34,7 @@ window.WEDDING_DATA = {
   venue: {
     name: "Indira Colony, Banswara",
     address: "Indira Colony, Banswara, Bhawanpura, Rajasthan",
-    locationShort: "Banswara, Rajasthan",
+    locationShort: "Dungarpur, Rajasthan",
     mapsUrl: "https://maps.app.goo.gl/ZePtbzXpX1Z15ZJZA?g_st=ic",
   },
 
